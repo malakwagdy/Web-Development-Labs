@@ -1,0 +1,10 @@
+*.docx
+*.pdf
+*.pptx
+.vscode/
+.DS_Store
+node_modules/
+package-lock.json
+.env
+Lab2_hagar/
+Lab7/
